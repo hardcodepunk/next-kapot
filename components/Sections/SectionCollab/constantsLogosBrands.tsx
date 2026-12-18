@@ -1,5 +1,6 @@
 // Media
 import LogoSkatepro from './../../../public/images/illustrations/sponsor__skatepro.svg'
+import LogoSkateheaven from './../../../public/images/illustrations/sponsor__skateheaven.svg'
 import LogoReign from './../../../public/images/illustrations/sponsor__reign.svg'
 import LogoGroundControl from './../../../public/images/illustrations/sponsor__ground-control.svg'
 import LogoRazors from './../../../public/images/illustrations/sponsor__razors.svg'
@@ -15,6 +16,7 @@ import LogoMijnleuven from './../../../public/images/illustrations/sponsor__mijn
 
 export const logosBrands = [
   { src: LogoSkatepro, height: 40, alt: 'SkatePro', link: 'https://www.skatepro.com/' },
+  { src: LogoSkateheaven, height: 65, alt: 'Skateheaven', link: 'https://www.skateheaven.be/' },
   { src: LogoReign, height: 60, alt: 'Reign Liners', link: 'https://sunshinedistribution.com/collections/reign' },
   { src: LogoGroundControl, height: 50, alt: 'Ground Control', link: 'https://sunshinedistribution.com/collections/ground-control' },
   { src: LogoRazors, height: 50, alt: 'Razors Skate Co', link: 'https://www.razorskate.com/' },
